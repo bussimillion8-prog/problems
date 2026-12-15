@@ -9,4 +9,3 @@ while num > 0:
     num = num // 10
 
 print("Largest digit:", Largest)
-print("Largest digit:", Largest)
